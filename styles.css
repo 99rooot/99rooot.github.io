@@ -40,8 +40,6 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 .hero::before { content: ''; position: absolute; z-index: -3; inset: 0; background: radial-gradient(ellipse at 77% 48%,#375e3055 0%,#1d342855 24%,#0d1611 64%); }
 #hero-field { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; display: block; }
 .hero-shade { pointer-events: none; position: absolute; z-index: 0; inset: 0; background: linear-gradient(90deg,#0d1611 0%, #0d1611f5 20%,#0d1611b8 39%,#0d161120 64%,transparent 100%); }
-.hero-figure-label { position: absolute; z-index: 1; bottom: 79px; right: max(48px, calc((100% - 1344px) / 2)); color: #a9bfaa; font-size: 12px; font-weight: 500; letter-spacing: .015em; }
-.hero-figure-label span { color: var(--accent); margin: 0 4px; }
 .hero-inner { position: relative; z-index: 1; min-height: max(780px,100svh); padding: 141px 0 104px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
 .hero-kicker { display: flex; align-items: center; gap: 9px; letter-spacing: -.01em; font: 500 14px/1.5 var(--font); color: #c1d1bf; margin-bottom: 23px; }
 .signal { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 13px #c5ff6580; }
@@ -243,7 +241,6 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
   .hero { min-height: max(680px,100svh); }
   .hero-inner { min-height: max(680px,100svh); padding-top: 128px; }
   .hero-title { font-size: clamp(82px,12vw,132px); }
-  .hero-figure-label { right: 28px; }
   .project-media { min-height: 242px; }
   .project-card .project-art { padding-inline: 23px; }
   .work-section { padding: 74px 0 86px; }
@@ -264,7 +261,6 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
   .hero-title { font-size: clamp(57px,14.5vw,97px); letter-spacing: -.055em; }
   .hero-kicker { font-size: 12px; margin-bottom: 17px; }
   .hero-shade { background: linear-gradient(180deg,#0d161125 0%,#0d161137 24%,#0d1611b3 59%,#0d1611 100%); }
-  .hero-figure-label { top: 82px; bottom: auto; right: 18px; font-size: 11px; }
   .hero-grid { background-size: 48px 48px; mask-image: linear-gradient(180deg,#000,transparent 70%); }
   .hero-description { margin-top: 14px; }
   .hero-subtitle { font-size: 17px; }
