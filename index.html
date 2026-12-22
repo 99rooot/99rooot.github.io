@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="박주환의 2026년 프로젝트 포트폴리오. 수학과 데이터과학, AI 서비스, 개인 자동화 작업을 기록합니다.">
+  <title>Joohwan Park · Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="projects.js" defer></script>
+  <script src="site.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body class="home" id="top">
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="홈">Joohwan Park<span>.</span></a>
+      <nav aria-label="주 메뉴"><a href="#work">Projects</a><a href="#about">About</a><a href="#activity">Activities</a></nav>
+      <span class="nav-year">2026년</span>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <canvas id="hero-field" aria-hidden="true"></canvas>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-inner wrapper">
+        <p class="hero-kicker hero-enter"><span class="signal"></span> 인천대학교 · 수학과 / 데이터과학과</p>
+        <h1 id="hero-heading" class="hero-title"><span class="hero-line"><span>Joohwan</span></span><span class="hero-line"><span>Park<span class="hero-period">.</span></span></span></h1>
+        <div class="hero-description hero-enter"><p class="hero-subtitle">데이터와 수학으로 문제를 구조화하고,<br>AI를 활용해 해결 방법을 탐구합니다.</p></div>
+        <a class="hero-link hero-enter" href="#work"><span>프로젝트 보기</span><span class="round-arrow" aria-hidden="true">↘</span></a>
+        <div class="hero-bottom"><span>2026년 프로젝트 포트폴리오</span><a href="#work" aria-label="프로젝트 영역으로 이동">아래로 ↓</a></div>
+      </div>
+    </section>
+    <section class="work-section wrapper" id="work">
+      <div class="work-heading reveal"><h2>Projects<span>.</span></h2><p>BAI, 공모전, AI 활용 개인 작업을 통해<br>기획하고 구현하며 검증한 프로젝트입니다.</p></div>
+      <div class="project-toolbar reveal">
+        <div class="filters" role="group" aria-label="프로젝트 분류">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">전체</button>
+          <button type="button" class="filter" data-filter="서비스" aria-pressed="false">서비스</button>
+          <button type="button" class="filter" data-filter="데이터 · 분석" aria-pressed="false">데이터·분석</button>
+          <button type="button" class="filter" data-filter="자동화 · 도구" aria-pressed="false">자동화·도구</button>
+        </div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="project-search" type="search" placeholder="프로젝트 검색" aria-label="프로젝트 검색"></label>
+      </div>
+      <p class="result-count" id="results-label" aria-live="polite"></p>
+      <div id="project-collection" class="project-collection"></div>
+    </section>
+    <section class="about-section" id="about">
+      <div class="wrapper about-inner">
+        <div class="about-grid reveal">
+          <h2>About<span>.</span></h2>
+          <div>
+            <p class="about-lead">박주환, 인천대학교 수학과.</p>
+            <p>데이터과학을 복수전공하며 수학적 사고와 데이터를 바탕으로 문제의 본질을 찾는 것을 공부하고 있습니다. 서비스 기획부터 알고리즘 설계, 분석 결과의 검증까지 이어지는 과정에 관심이 있습니다.</p>
+            <div class="about-tags"><span>데이터 분석</span><span>AI 서비스</span><span>알고리즘 설계</span><span>서비스 기획</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="activity" class="activity-section wrapper">
+      <h2 class="activity-title reveal">Activities &amp; Awards<span>.</span></h2>
+      <div class="timeline reveal">
+        <div class="timeline-item"><time>2026.11</time><span class="timeline-type award">수상</span><div><h3>데이터과학과 서비스 공모전 최우수상(2위)</h3><p>BAI · CareerLens · 품질·분석 담당</p></div><a href="project.html?id=careerlens" aria-label="CareerLens 상세 보기">↗</a></div>
+        <div class="timeline-item"><time>2026.11</time><span class="timeline-type award">수상</span><div><h3>추계 품질경영 대학(원)생 아이디어 경진대회 특별상</h3><p>AINU · 3인 팀 프로젝트 총괄</p></div><a href="project.html?id=ainu" aria-label="AINU 상세 보기">↗</a></div>
+        <div class="timeline-item"><time>2026.07 – 12</time><span class="timeline-type">동아리</span><div><h3>데이터과학과 BAI</h3><p>AI 학습 · 팀 프로젝트 참여</p></div></div>
+        <div class="timeline-item"><time>2026.07 – 12</time><span class="timeline-type">교육</span><div><h3>AI BRIDGE</h3><p>저학년 튜티 대상 전공 개념 학습 지원 및 상호 피드백</p></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrapper footer-inner"><div><p>2026년 포트폴리오</p><strong>Joohwan Park<span>.</span></strong></div><a href="#top" class="footer-up">맨 위로 ↑</a></div>
+    <div class="wrapper footer-bottom"><span>© 2026 Joohwan Park</span><span>수학 · 데이터과학</span></div>
+  </footer>
+</body>
+</html>
